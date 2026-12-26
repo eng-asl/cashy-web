@@ -39,3 +39,4 @@
 /* The video cover has its own cream background: the card takes the same
    colour so the picture has no hard edge. */
 .guide-watch{background:#fde6c2;border-color:#f1d6aa}
+.future-media .guide-queue h3{display:none}
