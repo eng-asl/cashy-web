@@ -92,7 +92,6 @@ function serviceRender(){
     document.title='Cashy · '+word('first');
     document.querySelector('.privacy-note').textContent=word('trustIntro');
     document.querySelector('#faq details:last-child p').textContent=word('groupNote');
-    if(id('short-tracks').querySelector('a'))id('upcoming-media').open=true;
     if(id('social-channels').querySelector('a'))id('social').closest('details').open=true;
   }
 }
@@ -101,6 +100,4 @@ else{
   serviceRender();document.addEventListener('cashy-language',serviceRender);
   id('forecast-spend').addEventListener('input',paintForecast);
   id('markets').addEventListener('change',paintForecast);
-  if(location.hash==='#shorts')id('upcoming-media').open=true;
-  window.addEventListener('hashchange',()=>{if(location.hash==='#shorts')id('upcoming-media').open=true});
 }
