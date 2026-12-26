@@ -40,3 +40,4 @@
    colour so the picture has no hard edge. */
 .guide-watch{background:#fde6c2;border-color:#f1d6aa}
 .future-media .guide-queue h3{display:none}
+.future-media #social{padding:clamp(24px,3vw,40px) clamp(16px,2.6vw,32px);border-radius:12px}
