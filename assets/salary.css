@@ -1,0 +1,72 @@
+/* Only what the home page does not already have. Colours, type, buttons, cards
+   and sections come from hoodie.css, edition.css and service.css. */
+.hero-copy :is(input,label){pointer-events:auto}
+.salary-label{display:block;margin-top:clamp(20px,2.4vw,36px);font-weight:650;font-size:15px}
+.salary-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+[dir=rtl] .salary-row svg{transform:scaleX(-1)}
+.field{display:flex;align-items:center;gap:10px;min-width:0;padding-inline:14px;background:#fff;border:1px solid #a7bdb0;border-radius:8px}
+.field:focus-within{outline:3px solid #146b56;outline-offset:2px}
+.field input{width:100%;min-width:0;min-height:46px;padding:0;border:0;outline:0;background:none;color:var(--ink);font-family:inherit;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}
+.salary-row .field{width:250px}.salary-row .field input{min-height:54px;font-size:24px}
+.unit{font-size:14px;color:#536158;white-space:nowrap}
+.small-print{margin-top:12px;font-size:14px;color:#536158}
+
+#month,#future{scroll-margin-top:-16px}
+.goals .heading p,#end h2{text-wrap:balance}
+
+/* Casho lives in one slot at a time. The others show his picture at rest. */
+.slot{position:relative;container-type:size}
+.slot .resting{position:absolute;bottom:0;left:50%;width:min(80cqw,68.8cqh);height:auto;transform:translateX(-50%)}
+.slot.live .resting{visibility:hidden}
+#stage,#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#stage canvas{touch-action:pan-y;cursor:grab}#stage canvas.held{cursor:grabbing}
+.slot:not(.live) #stage{visibility:hidden}
+.worth{position:absolute;top:14px;left:50%;transform:translateX(-50%);padding:5px 14px;border-radius:99px;background:#e0ebdc;color:#185b46;font-size:13px;font-weight:650;white-space:nowrap;pointer-events:none}
+.hero .slot{position:absolute;z-index:0;top:0;bottom:0;inset-inline-end:0;width:51%}
+#month .slot{height:clamp(240px,min(31vw,38svh),400px);margin-block:22px calc(-1*clamp(48px,6.5vw,94px))}
+#month .report-grid{align-items:end}#month .statement{align-self:center}
+#month.report-section.extra{padding-block:clamp(48px,6.5vw,94px);overflow:hidden}
+.glow{position:sticky;top:calc(var(--head) + 20px);height:min(560px,44vw,calc(100svh - var(--head) - 40px));align-self:start}
+.glow::before{content:'';position:absolute;inset:0 -6%;background:radial-gradient(ellipse,#f9e7ba,#fff0 69%)}
+
+.strip{display:flex;gap:3px;height:14px;margin:14px 0 18px;border-radius:99px;overflow:hidden}
+.strip i{min-width:0;background:var(--tone)}
+.share{display:grid;grid-template-columns:1fr auto;gap:0 12px;padding-top:9px;border-top:1px solid #dfe4da;font-size:14px}
+.share label{display:flex;align-items:center;gap:8px}
+.share label[style]::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--tone)}
+.share output{font-weight:700;font-variant-numeric:tabular-nums}
+.share input{grid-column:1/-1;width:100%;height:32px;margin:0;accent-color:#146b56;cursor:pointer;touch-action:pan-y}
+
+.goals{padding-block:clamp(60px,7vw,110px) clamp(40px,5vw,80px);background:#fff;overflow:clip}
+.goals .heading{padding-inline:5%;margin-bottom:clamp(24px,3.4vw,52px)}.goals .heading h2 b{font:inherit}
+.goals .report-grid{grid-template-columns:1fr .85fr}
+.result{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px;color:#536158}
+.chart{position:relative;height:150px;margin:8px 0 34px;border-bottom:1px solid #a9b9ab}
+.chart svg{position:absolute;inset:0;width:100%;height:100%;stroke:none}
+.tick{position:absolute;top:calc(100% + 5px);transform:translateX(-50%);font-size:12px;color:#536158;white-space:nowrap}
+.goal{position:absolute;top:0;bottom:0;border-left:2px dashed #103f32}
+.goal span{position:absolute;top:-3px;left:8px;font-size:13px;font-weight:700;white-space:nowrap}.goal.flip span{left:auto;right:8px}
+.key{display:flex;flex-wrap:wrap;gap:2px 18px;margin:0 0 16px;padding:0;list-style:none;font-size:13px;color:#536158}
+.key li::before{content:'';display:inline-block;width:9px;height:9px;margin-inline-end:7px;border-radius:50%;background:#efbc55}
+.key .reached::before{background:#146b56}.key .below::before{background:#ef4444}
+.pair{display:grid;grid-template-columns:1.4fr 1fr;gap:14px;margin-top:6px;font-size:14px;font-weight:650}
+.pair .field,.pair select{margin-top:5px}
+.pair select{width:100%;min-height:48px;padding:5px 9px;border:1px solid #a7bdb0;border-radius:8px;background:#fff}
+#end .button{justify-self:start;padding:15px 25px}
+
+@media(min-width:711px) and (max-width:1100px){
+  .hero-copy .small-print,.hero-copy .lead{max-width:38vw}.hero .salary-row .field{width:165px}.salary-row .button{padding-inline:16px}
+}
+@media(max-width:710px){
+  .hero .slot{position:relative;width:100%;height:min(46svh,380px)}
+  .salary-row .field{flex:1}.salary-row .field input{min-height:46px;font-size:20px}
+  #month .slot,.glow{height:290px}#month .slot{margin-block:14px -23px}
+  .goals .report-grid{display:flex;flex-direction:column-reverse;align-items:stretch;gap:0}
+  .glow{position:relative;top:0;align-self:stretch}.chart{height:130px}
+}
+/* Short laptops: Casho and the sliders fit on one screen. */
+@media(min-width:711px) and (max-height:760px){
+  #month.report-section.extra{padding-block:26px}#month .slot{height:270px;margin-block:12px -26px}
+  #month .statement{padding-block:18px}#month .amount-title{margin-top:6px}#month .strip{margin:8px 0 10px}
+  #month .share{padding-top:5px}#month .share input{height:26px}
+}

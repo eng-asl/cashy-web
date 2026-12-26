@@ -1,0 +1,33 @@
+.service-head,.trust-sheet,.trust-footer,.lost{width:min(92%,1120px);margin-inline:auto}
+.service-head{display:flex;gap:22px;align-items:center;padding:14px 0;border-bottom:1px solid #d6e3da}.service-head select{margin-inline-start:auto}
+.service-head a:not(.brand),.service-links a,.privacy-link,.launch-jump,.lost-links>a:not(.button){color:#13583e;text-decoration:underline;text-underline-offset:4px;font-weight:650}
+.trust-sheet{max-width:800px;padding-block:clamp(32px,6vw,80px)}
+.trust-sheet h1,.lost h1,.launch-box h2{font-size:clamp(32px,4.4vw,60px);line-height:1.16;letter-spacing:-.04em}
+.trust-sheet h2,.pro-preview h3{font-size:clamp(20px,2.4vw,30px);line-height:1.32;margin:0 0 9px}
+.trust-sheet section{padding-block:24px;border-block-end:1px solid #d8e4da}.trust-sheet section p,.lost p,.launch-box p,.pro-preview p{line-height:1.75}
+.trust-sheet section p{max-width:74ch;color:#374e42}
+:lang(ar) :is(.trust-sheet,.lost,.launch-box,.pro-preview) :is(h1,h2,h3){letter-spacing:0;line-height:1.46}
+.trust-footer,.social-footer.trust-footer{display:flex;justify-content:space-between;gap:22px;flex-wrap:wrap;align-items:center;border-top:1px solid #d6e3da;padding:24px 0 38px;background:transparent;color:#17382a}
+.service-links{display:flex;flex-wrap:wrap;gap:8px 19px}.service-links a{font-size:.92rem;padding:4px 0}.privacy .service-links{margin-top:16px}
+#how.steps{padding-block:clamp(24px,3vw,45px)}#how .step-grid{margin-top:24px}#how .heading h2{font-size:clamp(25px,3vw,40px)}#how .step h3{font-size:clamp(18px,2vw,24px)}
+#how .stepicon{width:52px;height:52px;border-radius:16px}#how .step-grid:before,#how .step-grid:after{top:26px}
+.pro-preview,.launch-box{border-radius:22px;display:grid;grid-template-columns:1fr 1fr;gap:clamp(22px,5vw,70px);align-items:center;padding:clamp(22px,4vw,48px)}
+.pro-preview{margin-block:20px;background:#eff5e9;color:#173e31}.pro-preview input{width:100%;accent-color:#146b56}.pro-preview label{display:flex;justify-content:space-between;gap:10px}.pro-preview output{font-size:2rem;font-weight:760}
+.launch-box{background:#164d3b;color:white;margin-block:28px 52px}.launch-box h2{font-size:clamp(28px,3.3vw,48px)}.launch-box .privacy-link{display:inline-block;color:#fff;margin-top:12px}
+.request-box{display:grid;gap:14px;min-width:0}.trust-sheet .request-box{margin-top:28px;padding:24px;border:1px solid #cddccf;border-radius:16px;background:#f1f5ed}
+.request-box label:not(.consent){display:grid;gap:5px;font-weight:650}.request-box :is(input:not([type=checkbox]),textarea){width:100%;min-width:0;font:inherit;color:#193d2c;border:1px solid #a7bdb0;border-radius:8px;padding:10px;background:#fff}
+.request-box .consent{display:flex;gap:9px;align-items:baseline}.request-box .button{justify-self:start;padding:11px 18px}.launch-box .button{background:#ffcf76;color:#203427}.request-box button:disabled{opacity:.65}.request-box [role=status]:empty,.inbox-note:empty{display:none}.request-box .inbox-note{font-size:.84rem}
+.launch-jump{display:inline-block;margin-top:12px}.future-media{padding:12px 0;border-bottom:1px solid #cedccc}.future-media #social{padding:20px 0}.future-media .shorts-shelf{margin-top:12px}
+#videos .guide-grid{grid-template-columns:1fr;max-width:700px}#videos .guide-watch{width:100%}
+.lost{min-height:65vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(20px,4vw,70px);padding:clamp(30px,5vw,72px) 0}
+.lost-art{position:relative;display:grid;place-items:center;isolation:isolate;border-radius:46% 48% 23% 25%;background:radial-gradient(ellipse at 50% 80%,#f8ce77,#f8eac4 63%,#fff 73%);aspect-ratio:1.16}
+.lost-art b{position:absolute;inset:1% 0 auto;text-align:center;font:900 clamp(80px,12vw,180px)/1 Inter,sans-serif;color:#14573d;letter-spacing:-.065em;z-index:-1}
+.lost-art img{width:69%;margin-top:16%;filter:drop-shadow(0 12px 8px #503e1c1f)}.lost-links{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:20px}
+[hidden]{display:none!important}
+@media(max-width:720px){.pro-preview,.launch-box,.lost{grid-template-columns:minmax(0,1fr)}.lost{gap:16px}.lost-art{max-width:300px;width:100%;margin:auto}.trust-footer{gap:14px}.trust-sheet .request-box{padding:16px}}
+
+#plans > .offer-controls{margin-block:24px 18px}
+
+@media(max-width:720px){
+  .lost-art b{inset-block-start:0;font-size:clamp(86px,24vw,100px)}
+}
